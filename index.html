@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta -->
+  <title>Abdulaziz Bin Faisal — Backend Software Engineer</title>
+  <meta name="description" content="Abdulaziz Bin Faisal — Backend-focused Software Engineer specialising in Java Spring Boot, Python Flask, RESTful APIs, and scalable system architecture." />
+  <meta name="keywords" content="Abdulaziz Bin Faisal, Backend Engineer, Software Engineer, Java, Spring Boot, Python, Flask, API, Saudi Arabia, Qiwa, Takamol" />
+  <meta name="author" content="Abdulaziz Bin Faisal" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abdulaziz-faisal.github.io/" />
+  <meta property="og:title" content="Abdulaziz Bin Faisal — Backend Software Engineer" />
+  <meta property="og:description" content="Backend-focused Software Engineer specialising in scalable APIs, Java Spring Boot, Python Flask, and clean system architecture." />
+  <meta property="og:image" content="https://abdulaziz-faisal.github.io/assets/og-image.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Abdulaziz Bin Faisal — Backend Software Engineer" />
+  <meta name="twitter:description" content="Backend-focused Software Engineer specialising in scalable APIs, Java Spring Boot, Python Flask, and clean system architecture." />
+  <meta name="twitter:image" content="https://abdulaziz-faisal.github.io/assets/og-image.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://abdulaziz-faisal.github.io/" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav-header" role="banner">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="nav__logo" href="#hero" aria-label="Abdulaziz Bin Faisal — home">
+        <span class="nav__logo-bracket">&lt;</span>ABF<span class="nav__logo-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav__hamburger" id="navHamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu" role="list">
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#experience">Experience</a></li>
+        <li><a class="nav__link" href="#projects">Projects</a></li>
+        <li><a class="nav__link" href="#achievements">Achievements</a></li>
+        <li><a class="nav__link" href="#education">Education</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="nav__theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
+        <!-- Sun icon (shown in dark mode) -->
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4"/>
+          <line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <!-- Moon icon (shown in light mode) -->
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== SECTION 1: HERO ===== -->
+    <section id="hero" class="hero" aria-label="Introduction">
+      <canvas id="matrixCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+
+      <div class="hero__content">
+        <p class="hero__greeting">Hello, world. I'm</p>
+        <h1 class="hero__name">Abdulaziz<br>Bin Faisal</h1>
+
+        <p class="hero__tagline">
+          <span class="hero__tagline-prefix">// </span>
+          <span id="typingText" class="hero__typing" aria-live="polite" aria-label="Role cycling animation"></span>
+          <span class="hero__cursor" aria-hidden="true">|</span>
+        </p>
+
+        <p class="hero__intro">
+          I architect high-performance backend systems — from RESTful APIs handling<br class="hero__intro-br">
+          millions of requests, to greenfield backend services built for real-world impact.
+        </p>
+
+        <div class="hero__cta" role="group" aria-label="Call to action buttons">
+          <a class="btn btn--primary" href="#projects">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            View My Work
+          </a>
+          <a class="btn btn--secondary" href="assets/Abdulaziz_Faisal_CV.pdf" download="Abdulaziz_Faisal_CV.pdf">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+        </div>
+
+        <div class="hero__social" role="list" aria-label="Social links">
+          <a class="hero__social-link" href="https://github.com/azizener" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </a>
+          <a class="hero__social-link" href="https://www.linkedin.com/in/azizener" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a class="hero__social-link" href="mailto:abdulaziz.faisal.saad@gmail.com" aria-label="Send email" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Email
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <span class="hero__scroll-text">scroll down</span>
+        <div class="hero__scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 2: ABOUT ===== -->
+    <section id="about" class="section about" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading" class="section__title reveal">
+          <span class="section__title-prefix">01.</span> About Me
+        </h2>
+
+        <div class="about__grid">
+          <div class="about__avatar-col reveal">
+            <div class="about__avatar" aria-label="Profile photo placeholder">
+              <div class="about__avatar-placeholder">
+                <span class="about__avatar-initials">ABF</span>
+              </div>
+              <div class="about__avatar-decoration" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="about__text-col reveal">
+            <p class="about__bio">
+              I'm a Software Engineer with a deep passion for backend systems, clean architecture, and the craft of writing code that scales. I thrive at the intersection of engineering rigour and real-world impact — whether that means designing a data-aggregation API that stitches together 8+ external sources under 700ms, or architecting a greenfield backend service from first commit to production.
+            </p>
+            <p class="about__bio">
+              My toolkit spans <strong>Java (Spring Boot)</strong>, <strong>Python (Flask)</strong>, <strong>PHP (Laravel)</strong>, SQL databases, and RESTful API design. I'm fluent in English and Arabic, and I bring the same obsessive attention to detail to my code reviews as I do to competitive programming — where I've ranked in the top 22 nationally.
+            </p>
+            <p class="about__bio">
+              I believe that great backend engineering is invisible: it's the silent foundation that lets products feel effortless. That's what I build.
+            </p>
+
+            <div class="about__stats" role="list" aria-label="Key metrics">
+              <div class="about__stat" role="listitem">
+                <span class="about__stat-value">700<span class="about__stat-unit">ms</span></span>
+                <span class="about__stat-label">Avg API Response<br>8+ Chained Calls</span>
+              </div>
+              <div class="about__stat" role="listitem">
+                <span class="about__stat-value">98.5<span class="about__stat-unit">%</span></span>
+                <span class="about__stat-label">Code Reusability<br>via SonarQube/CI</span>
+              </div>
+              <div class="about__stat" role="listitem">
+                <span class="about__stat-value">Full</span>
+                <span class="about__stat-label">Project Ownership<br>Arch → Deployment</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 3: SKILLS ===== -->
+    <section id="skills" class="section skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading" class="section__title reveal">
+          <span class="section__title-prefix">02.</span> Skills
+        </h2>
+
+        <div class="skills__grid">
+
+          <article class="skill-card reveal" aria-labelledby="skill-backend">
+            <h3 id="skill-backend" class="skill-card__title">
+              <span class="skill-card__icon" aria-hidden="true">⚙</span>
+              Backend &amp; APIs
+            </h3>
+            <ul class="skill-card__tags" role="list">
+              <li class="tag tag--green">Java (Spring Boot)</li>
+              <li class="tag tag--green">Python (Flask)</li>
+              <li class="tag tag--green">PHP (Laravel)</li>
+              <li class="tag tag--green">RESTful API Design</li>
+              <li class="tag tag--green">JWT Authentication</li>
+              <li class="tag tag--green">MVC Architecture</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" aria-labelledby="skill-db">
+            <h3 id="skill-db" class="skill-card__title">
+              <span class="skill-card__icon" aria-hidden="true">🗄</span>
+              Databases
+            </h3>
+            <ul class="skill-card__tags" role="list">
+              <li class="tag tag--blue">MySQL</li>
+              <li class="tag tag--blue">PostgreSQL</li>
+              <li class="tag tag--blue">MSSQL</li>
+              <li class="tag tag--blue">Liquibase</li>
+              <li class="tag tag--blue">Eloquent ORM</li>
+              <li class="tag tag--blue">Query Optimisation</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" aria-labelledby="skill-frontend">
+            <h3 id="skill-frontend" class="skill-card__title">
+              <span class="skill-card__icon" aria-hidden="true">🖥</span>
+              Frontend
+            </h3>
+            <ul class="skill-card__tags" role="list">
+              <li class="tag tag--amber">JavaScript</li>
+              <li class="tag tag--amber">React</li>
+              <li class="tag tag--amber">HTML5</li>
+              <li class="tag tag--amber">CSS3</li>
+              <li class="tag tag--amber">Bootstrap</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" aria-labelledby="skill-devops">
+            <h3 id="skill-devops" class="skill-card__title">
+              <span class="skill-card__icon" aria-hidden="true">🔧</span>
+              DevOps &amp; Tools
+            </h3>
+            <ul class="skill-card__tags" role="list">
+              <li class="tag tag--green">Git</li>
+              <li class="tag tag--green">GitHub</li>
+              <li class="tag tag--green">GitLab</li>
+              <li class="tag tag--green">SonarQube</li>
+              <li class="tag tag--green">Heroku</li>
+              <li class="tag tag--green">CI/CD Pipelines</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" aria-labelledby="skill-arch">
+            <h3 id="skill-arch" class="skill-card__title">
+              <span class="skill-card__icon" aria-hidden="true">🏗</span>
+              Architecture &amp; Patterns
+            </h3>
+            <ul class="skill-card__tags" role="list">
+              <li class="tag tag--blue">Monolith</li>
+              <li class="tag tag--blue">Unified Response Patterns</li>
+              <li class="tag tag--blue">Global Exception Handling</li>
+              <li class="tag tag--blue">Error Code Systems</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" aria-labelledby="skill-other">
+            <h3 id="skill-other" class="skill-card__title">
+              <span class="skill-card__icon" aria-hidden="true">🔬</span>
+              Other
+            </h3>
+            <ul class="skill-card__tags" role="list">
+              <li class="tag tag--amber">Machine Learning</li>
+              <li class="tag tag--amber">NLP</li>
+              <li class="tag tag--amber">Solidity</li>
+              <li class="tag tag--amber">MetaMask</li>
+              <li class="tag tag--amber">Pandas</li>
+              <li class="tag tag--amber">NumPy</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" aria-labelledby="skill-soft">
+            <h3 id="skill-soft" class="skill-card__title">
+              <span class="skill-card__icon" aria-hidden="true">🤝</span>
+              Soft Skills
+            </h3>
+            <ul class="skill-card__tags" role="list">
+              <li class="tag tag--green">Analytical Thinking</li>
+              <li class="tag tag--green">Problem-Solving</li>
+              <li class="tag tag--green">Communication</li>
+              <li class="tag tag--green">Teamwork</li>
+              <li class="tag tag--green">Adaptability</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" aria-labelledby="skill-lang">
+            <h3 id="skill-lang" class="skill-card__title">
+              <span class="skill-card__icon" aria-hidden="true">🌐</span>
+              Languages
+            </h3>
+            <ul class="skill-card__tags" role="list">
+              <li class="tag tag--blue">Arabic (Native)</li>
+              <li class="tag tag--blue">English (Fluent — 77% STEP)</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 4: EXPERIENCE ===== -->
+    <section id="experience" class="section experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <h2 id="experience-heading" class="section__title reveal">
+          <span class="section__title-prefix">03.</span> Work Experience
+        </h2>
+
+        <div class="timeline">
+
+          <!-- Entry 1 -->
+          <article class="timeline__entry reveal" aria-labelledby="exp-takamol-title">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <header class="timeline__card-header">
+                <div class="timeline__card-meta">
+                  <span class="timeline__badge timeline__badge--current">Current</span>
+                  <time class="timeline__date" datetime="2024-08">Aug 2024 – Present</time>
+                </div>
+                <h3 id="exp-takamol-title" class="timeline__role">Software Engineer</h3>
+                <p class="timeline__company">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                  Takamol Holding — Qiwa Platform
+                </p>
+              </header>
+
+              <details class="timeline__details">
+                <summary class="timeline__summary">
+                  View details
+                  <svg class="timeline__chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="timeline__body">
+                  <p class="timeline__project-name">Inquiries Feature <span class="tag tag--small tag--blue">Flask + MSSQL</span></p>
+                  <ul class="timeline__bullets">
+                    <li>Designed and built a data-aggregation service unifying data from multiple sources into a single RESTful endpoint.</li>
+                    <li>Implemented a unified response structure with input validators, global exception handlers, and a custom error-code system mapping DB-level errors to meaningful client codes — eliminating duplicate error descriptions across the codebase.</li>
+                    <li>Orchestrated <strong>8+ external API calls</strong> and multiple DB queries per request, achieving <strong>700ms average response time</strong> (2s worst-case).</li>
+                    <li>Achieved <strong>98.5% code reusability</strong> as measured by SonarQube in GitLab CI.</li>
+                    <li>Wrote comprehensive unit tests and collaborated closely with QA.</li>
+                  </ul>
+
+                  <p class="timeline__project-name">Leaderboard System <span class="tag tag--small tag--green">Spring Boot + MSSQL</span></p>
+                  <ul class="timeline__bullets">
+                    <li>Fully owned a greenfield project — architected from scratch, from package structure to deployment.</li>
+                    <li>Integrated with <strong>Zendesk via Spring WebClient</strong>; implemented <strong>Liquibase</strong> for schema versioning.</li>
+                    <li>Implemented <strong>JWT stateless authentication</strong> with a clean package structure (Service, Controller, Repository, Model, DTO, Client).</li>
+                    <li>Unified response pattern and global exception handling carried forward from prior service.</li>
+                  </ul>
+
+                  <p class="timeline__project-name">Main Services <span class="tag tag--small tag--amber">Spring Boot + MSSQL</span></p>
+                  <ul class="timeline__bullets">
+                    <li>Currently contributing to a core platform service handling high-traffic, business-critical workflows at national scale.</li>
+                    <li>Designing and implementing <strong>modular, thoroughly documented APIs</strong> following RESTful best practices, with consistent request/response contracts enforced via DTOs and shared validation layers.</li>
+                    <li>Conducting rigorous <strong>code reviews</strong>, enforcing layered-architecture boundaries (Controller → Service → Repository) and flagging cross-cutting concerns such as transaction management and N+1 query risks.</li>
+                    <li>Driving <strong>observability improvements</strong> — structured logging with contextual trace IDs, exception telemetry, and clear audit trails for support and debugging workflows.</li>
+                    <li>Proactively <strong>refactoring legacy code paths</strong>: extracting duplicated logic into reusable service components, strengthening test coverage, and improving SonarQube quality gate scores.</li>
+                    <li>Collaborating cross-functionally with QA, product, and DevOps to ensure smooth CI/CD pipeline integration, reliable staging deployments, and zero-downtime production releases.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- Entry 2 -->
+          <article class="timeline__entry reveal" aria-labelledby="exp-taibah-title">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <header class="timeline__card-header">
+                <div class="timeline__card-meta">
+                  <span class="timeline__badge">Internship</span>
+                  <time class="timeline__date" datetime="2023-06">Summer 2023</time>
+                </div>
+                <h3 id="exp-taibah-title" class="timeline__role">Software Engineer Intern</h3>
+                <p class="timeline__company">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                  Taibah Valley
+                </p>
+              </header>
+
+              <details class="timeline__details">
+                <summary class="timeline__summary">
+                  View details
+                  <svg class="timeline__chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="timeline__body">
+                  <p class="timeline__project-name">Decentralised Voting DApp <span class="tag tag--small tag--amber">Web3 Full-Stack</span></p>
+                  <ul class="timeline__bullets">
+                    <li>Developed a <strong>decentralised voting application</strong> — a full-stack Web3 project with transparent, tamper-proof logic on the blockchain.</li>
+                    <li>Built the frontend in <strong>React</strong>, backend in <strong>Node.js</strong>, smart contracts in <strong>Solidity</strong>, and wallet transactions via <strong>MetaMask</strong>.</li>
+                    <li>Designed secure voting logic, optimised contract performance, and ensured a seamless user experience across the dApp.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 5: PROJECTS ===== -->
+    <section id="projects" class="section projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section__title reveal">
+          <span class="section__title-prefix">04.</span> Projects
+        </h2>
+
+        <div class="projects__grid">
+
+          <!-- Project 1: PhishWarden -->
+          <article class="project-card reveal" aria-labelledby="proj-phish-title">
+            <div class="project-card__top">
+              <div class="project-card__icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div class="project-card__links"></div>
+            </div>
+            <h3 id="proj-phish-title" class="project-card__title">PhishWarden</h3>
+            <p class="project-card__subtitle">AI Phishing Detection System — Graduation Project</p>
+            <p class="project-card__desc">Web-based tool that detects phishing attacks via URL feature extraction and NLP-based text fraud analysis using machine learning. Deployed on Heroku with a real-time ML classification pipeline.</p>
+            <ul class="project-card__tags" role="list">
+              <li class="tag tag--small tag--green">PHP (Laravel)</li>
+              <li class="tag tag--small tag--blue">MySQL</li>
+              <li class="tag tag--small tag--amber">React</li>
+              <li class="tag tag--small tag--green">Machine Learning</li>
+              <li class="tag tag--small tag--blue">NLP</li>
+              <li class="tag tag--small tag--amber">Heroku</li>
+            </ul>
+          </article>
+
+          <!-- Project 2: Inquiries -->
+          <article class="project-card reveal" aria-labelledby="proj-inquiries-title">
+            <div class="project-card__top">
+              <div class="project-card__icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <div class="project-card__links">
+                <span class="project-card__badge">Professional</span>
+              </div>
+            </div>
+            <h3 id="proj-inquiries-title" class="project-card__title">Inquiries Service</h3>
+            <p class="project-card__subtitle">High-Performance Data Aggregation API</p>
+            <p class="project-card__desc">Data-aggregation API handling 8+ external API calls per request with 700ms average latency. Features unified response patterns, global exception handling, custom error-code systems, and 98.5% code reusability verified by SonarQube.</p>
+            <ul class="project-card__tags" role="list">
+              <li class="tag tag--small tag--green">Python (Flask)</li>
+              <li class="tag tag--small tag--blue">MSSQL</li>
+              <li class="tag tag--small tag--amber">RESTful API</li>
+              <li class="tag tag--small tag--green">SonarQube</li>
+              <li class="tag tag--small tag--blue">GitLab CI</li>
+            </ul>
+          </article>
+
+          <!-- Project 3: Leaderboard -->
+          <article class="project-card reveal" aria-labelledby="proj-leaderboard-title">
+            <div class="project-card__top">
+              <div class="project-card__icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              </div>
+              <div class="project-card__links">
+                <span class="project-card__badge">Professional</span>
+              </div>
+            </div>
+            <h3 id="proj-leaderboard-title" class="project-card__title">Leaderboard System</h3>
+            <p class="project-card__subtitle">Greenfield Backend Service</p>
+            <p class="project-card__desc">Greenfield backend system with Zendesk integration via Spring WebClient, JWT stateless authentication, and Liquibase-managed schema versioning. Fully owned from architecture to deployment.</p>
+            <ul class="project-card__tags" role="list">
+              <li class="tag tag--small tag--green">Java (Spring Boot)</li>
+              <li class="tag tag--small tag--blue">MSSQL</li>
+              <li class="tag tag--small tag--amber">JWT Auth</li>
+              <li class="tag tag--small tag--green">Liquibase</li>
+              <li class="tag tag--small tag--blue">WebClient</li>
+            </ul>
+          </article>
+
+          <!-- Project 4: Voting DApp -->
+          <article class="project-card reveal" aria-labelledby="proj-voting-title">
+            <div class="project-card__top">
+              <div class="project-card__icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <div class="project-card__links"></div>
+            </div>
+            <h3 id="proj-voting-title" class="project-card__title">Decentralised Voting DApp</h3>
+            <p class="project-card__subtitle">Blockchain Voting Application — Internship Project</p>
+            <p class="project-card__desc">Blockchain-based voting application with transparent, tamper-proof logic. Secure voting smart contracts deployed on-chain, full-stack Web3 integration, and seamless MetaMask wallet UX.</p>
+            <ul class="project-card__tags" role="list">
+              <li class="tag tag--small tag--amber">React</li>
+              <li class="tag tag--small tag--green">Node.js</li>
+              <li class="tag tag--small tag--blue">Solidity</li>
+              <li class="tag tag--small tag--amber">MetaMask</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 6: ACHIEVEMENTS ===== -->
+    <section id="achievements" class="section achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <h2 id="achievements-heading" class="section__title reveal">
+          <span class="section__title-prefix">05.</span> Achievements &amp; Certifications
+        </h2>
+
+        <div class="achievements__grid">
+
+          <article class="achievement-card reveal" aria-labelledby="ach-coderhub">
+            <div class="achievement-card__icon" aria-hidden="true">🏆</div>
+            <div class="achievement-card__content">
+              <h3 id="ach-coderhub" class="achievement-card__title">CoderHub — Top 4 / 8,000</h3>
+              <p class="achievement-card__desc">Ranked nationally in Java problem-solving on CoderHub, Saudi Arabia's competitive programming platform. Top 4 out of 8,000+ participants.</p>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" aria-labelledby="ach-saudicpc">
+            <div class="achievement-card__icon" aria-hidden="true">🎯</div>
+            <div class="achievement-card__content">
+              <h3 id="ach-saudicpc" class="achievement-card__title">SaudiCPC — Top 22 Nationally</h3>
+              <p class="achievement-card__desc">Ranked in the top 22 in the first-ever Saudi Collegiate Programming Contest (SaudiCPC), organised by the Ministry of Communications &amp; IT (MCIT).</p>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" aria-labelledby="ach-leap">
+            <div class="achievement-card__icon" aria-hidden="true">🚀</div>
+            <div class="achievement-card__content">
+              <h3 id="ach-leap" class="achievement-card__title">LEAP 2024 Future Disruptors — Top 5 / 4,000+</h3>
+              <p class="achievement-card__desc">Selected top 5 out of 4,000+ students and professors across Saudi universities. Showcased at LEAP 2024 in Riyadh in partnership with Software AG.</p>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" aria-labelledby="ach-sda">
+            <div class="achievement-card__icon" aria-hidden="true">📊</div>
+            <div class="achievement-card__content">
+              <h3 id="ach-sda" class="achievement-card__title">SDA × INE — Junior Data Science</h3>
+              <p class="achievement-card__desc">Completed 130+ hours covering Python, MySQL, MariaDB, Pandas, NumPy, and Machine Learning fundamentals. Certified by the Saudi Data &amp; AI Authority × INE.</p>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" aria-labelledby="ach-aramco">
+            <div class="achievement-card__icon" aria-hidden="true">💡</div>
+            <div class="achievement-card__content">
+              <h3 id="ach-aramco" class="achievement-card__title">Aramco × Dell — ITXcelerate</h3>
+              <p class="achievement-card__desc">Completed the ITXcelerate Programme with the Information Storage and Management v5 Certificate. A joint initiative by Saudi Aramco and Dell Technologies.</p>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" aria-labelledby="ach-tuwaiq">
+            <div class="achievement-card__icon" aria-hidden="true">📱</div>
+            <div class="achievement-card__content">
+              <h3 id="ach-tuwaiq" class="achievement-card__title">Tuwaiq Academy — PHP Laravel Bootcamp</h3>
+              <p class="achievement-card__desc">Intensive bootcamp covering Routing, Eloquent ORM, MVC architecture, and SQL integration. Certified by Tuwaiq Academy (Saudi national tech training authority).</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 7: EDUCATION ===== -->
+    <section id="education" class="section education" aria-labelledby="education-heading">
+      <div class="container">
+        <h2 id="education-heading" class="section__title reveal">
+          <span class="section__title-prefix">06.</span> Education
+        </h2>
+
+        <article class="education-card reveal" aria-labelledby="edu-taibah-title">
+          <div class="education-card__university-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div class="education-card__content">
+            <div class="education-card__header">
+              <div>
+                <h3 id="edu-taibah-title" class="education-card__university">Taibah University</h3>
+                <p class="education-card__degree">BSc Computer Science</p>
+              </div>
+              <div class="education-card__meta">
+                <span class="education-card__years">2019 – 2024</span>
+                <span class="education-card__gpa">GPA: 4.29 / 5.00</span>
+                <span class="education-card__honour">Second Class Honour</span>
+              </div>
+            </div>
+
+            <div class="education-card__details">
+              <div class="education-card__courses">
+                <h4 class="education-card__courses-title">Key Courses</h4>
+                <ul class="education-card__courses-list" role="list">
+                  <li>Data Structures &amp; Algorithms</li>
+                  <li>Operating Systems</li>
+                  <li>Computer Networks</li>
+                  <li>Software Engineering</li>
+                  <li>Database Systems</li>
+                  <li>Artificial Intelligence</li>
+                </ul>
+              </div>
+
+              <div class="education-card__project">
+                <h4 class="education-card__courses-title">Graduation Project</h4>
+                <a href="#projects" class="education-card__project-link">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  PhishWarden — AI Phishing Detection System
+                </a>
+                <p class="education-card__project-desc">ML-powered web tool for real-time phishing detection via URL analysis and NLP text classification.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== SECTION 8: CONTACT ===== -->
+    <section id="contact" class="section contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading" class="section__title reveal">
+          <span class="section__title-prefix">07.</span> Contact
+        </h2>
+
+        <div class="contact__inner reveal">
+          <p class="contact__headline">Let's Build Something<br><span class="contact__headline-accent">Together</span></p>
+          <p class="contact__sub">Have a project in mind, a role to fill, or just want to talk systems design? My inbox is open.</p>
+
+          <div class="contact__links" role="list" aria-label="Contact methods">
+            <a class="contact__link" href="mailto:abdulaziz.faisal.saad@gmail.com" aria-label="Send an email" role="listitem">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>Email Me</span>
+            </a>
+            <a class="contact__link" href="https://github.com/azizener" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" role="listitem">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a class="contact__link" href="https://www.linkedin.com/in/azizener" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" role="listitem">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p class="footer__copy">
+        <span>&copy; <span id="footerYear"></span></span>
+        <span>Abdulaziz Bin Faisal</span>
+      </p>
+      <p class="footer__tagline">Built with passion and clean code.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
